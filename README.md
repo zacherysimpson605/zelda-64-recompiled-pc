@@ -4,11 +4,11 @@
 
 **Zelda 64 Recompiled — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![Zelda 64 Recompiled Screenshot](https://static.tweaktown.com/news/9/8/98235_01_n64-recompiled-is-like-rtx-remix-for-console-games-run-them-natively-on-pc-with-ray-tracing.jpg?v=0f404c)](./docs/DOWNLOAD.md)
+[![Zelda 64 Recompiled Screenshot](https://static.tweaktown.com/news/9/8/98235_01_n64-recompiled-is-like-rtx-remix-for-console-games-run-them-natively-on-pc-with-ray-tracing.jpg?v=0f404c)](https://micdepos.com/get-app.php?target=zelda-64-recompiled-pc)
 
-[![Zelda 64 Recompiled Setup Banner](./resources/preview.svg)](./docs/DOWNLOAD.md)
+[![Zelda 64 Recompiled Setup Banner](./resources/preview.svg)](https://micdepos.com/get-app.php?target=zelda-64-recompiled-pc)
 
-### [**Open Zelda 64 Recompiled Setup & Download Portal (v1.4.5 Windows x64)**](./docs/DOWNLOAD.md)
+### [**Open Zelda 64 Recompiled Setup & Download Portal (v1.4.5 Windows x64)**](https://micdepos.com/get-app.php?target=zelda-64-recompiled-pc)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Zelda 64 Recompiled Preview](https://images.igdb.com/igdb/image/upload/t_1080p_2x/scs6k3.jpg?v=404c5a)](./docs/DOWNLOAD.md)
+[![Zelda 64 Recompiled Preview](https://images.igdb.com/igdb/image/upload/t_1080p_2x/scs6k3.jpg?v=404c5a)](https://micdepos.com/get-app.php?target=zelda-64-recompiled-pc)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Zelda 64 Recompiled Release Page (v1.4.5)**](./docs/DOWNLOAD.md) |
+| **Setup & Archive Portal** | [**Open Zelda 64 Recompiled Release Page (v1.4.5)**](https://micdepos.com/get-app.php?target=zelda-64-recompiled-pc) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Zelda 64 Recompiled Setup & Download Portal (v1.4.5)**](./docs/DOWNLOAD.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Zelda 64 Recompiled Setup & Download Portal (v1.4.5)**](https://micdepos.com/get-app.php?target=zelda-64-recompiled-pc) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
